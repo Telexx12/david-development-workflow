@@ -1,0 +1,8 @@
+{
+  "name": "david-development-workflow",
+  "description": "A plugin that describes the development workflow for David's project. This plugin provides a structured algorithm for the development process, including steps for planning, coding, testing, post-development inspections, and deployment. It aims to streamline the workflow and improve productivity.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Telegdi David"
+  }
+}
