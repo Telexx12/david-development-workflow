@@ -15,3 +15,6 @@ In the planning phase we do not modify any files or codes, we just analyze the p
 - A részletes képben már szeleteket fogunk létrehozni, mindegyik szelet kap egy rövid azonosítót, és a szeleteket úgy kell megalkotni, hogy azok maximum 40 fájl érintsenek, ennél nagyobb szeleteket le kell bontani több körre.
 - A fejlesztés ezek a szeletek alapján fognak történni.
 - A tervről egy rövid .md fájlt fogunk készíteni amit a projekt docs mappájába fogunk elhelyezni, ebben az md file-ban a szeleteket fogjuk felsorolni, rövid leírást arról, hogy mi a szelet célja, és milyen fájlokat érint. Ezt a fájlt a fejlesztés során folyamatosan frissíteni fogjuk, és ebből fogjuk tudni, hogy éppen hol tartunk a fejlesztéssel.
+- Konkrét lépéseket kell leírjak majd ide amiket ebben a körben kell tudni:
+  - Használandó technológiák, verziókkal
+  - Mappastruktúra
