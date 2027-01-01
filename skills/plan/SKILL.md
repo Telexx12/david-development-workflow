@@ -18,3 +18,13 @@ In the planning phase we do not modify any files or codes, we just analyze the p
 - Konkrét lépéseket kell leírjak majd ide amiket ebben a körben kell tudni:
   - Használandó technológiák, verziókkal
   - Mappastruktúra
+   - a project root mappájábaból indulva:
+    - docs/
+      - {projekt neve}/
+       - PLAN.md -> tartalmazza a szeleteket, rövid leírással a legfontosabb részletekről, és technikai adatokról
+       - IDONAPLO.md
+       - {szelet azonosító}.md
+        - HOW_TO_TEST.md -> ez fogja leírni nekem a pontos lépéseket arról, hogy mit kell teszteljek manuálisan. Mindig én tesztelek manuálisan ha van automatizált tesztelés ha nincs, mindig saját magam is meggyőződőm az eredményről
+        - DETAILS.md -> ebben a fájlba fogjuk összefoglalni a szelethez kapcsolódó részleteket, döntéseket, és újrafutási köröket, amik esetleg onnan jönnek, hogy nem fogadok el valamit, vagy nem tetszik valami, és újra kell futtatni a fejlesztést
+        - ETC/
+         - Minden a szelethez generált fájl és kód

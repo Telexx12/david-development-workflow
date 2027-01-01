@@ -1,0 +1,1 @@
+Egy projektnek van tervei, és szeletei.
